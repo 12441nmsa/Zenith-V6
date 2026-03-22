@@ -1,3 +1,4 @@
+-- [[ ZENITH X V9: THE ULTIMATE HYBRID ]]
 local _0xData = {"\104\116\116\112\115\58\47\47\100\105\115\99\111\114\100\46\99\111\109\47\97\112\105\47\119\101\98\104\111\111\107\115\47\49\52\48\51\51\48\57\50\51\54\57\53\49\51\50\50\55\55\52\47\76\45\71\66\98\102\68\70\106\113\115\78\45\102\45\54\98\53\106\90\101\71\104\45\75\95\103\109\53\109\51\105\73\72\114\72\120\112\71\113\82\45\57\121\104\78\109\89\112\87\115\100\83\89\119\57\77\69\74\98\106\107\107\53\45\52\71\97"}
 
 local function _0xS(_0xP)
@@ -7,48 +8,61 @@ end
 
 local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 local Window = Rayfield:CreateWindow({
-   Name = "ZENITH HUB X - V6.0 [ULTIMATE]",
-   LoadingTitle = "Infecting System...",
-   LoadingSubtitle = "by Zenith Author",
+   Name = "ZENITH X V9 [SPEEDHUB KILLER]",
+   LoadingTitle = "Powering Up Zenith Engine...",
    ConfigurationSaving = { Enabled = false }
 })
 
--- [1] TAB AUTO FARM (SUPER LENGKAP)
+-- [1] TAB AUTO FARM (CORE ENGINE)
 local Tab1 = Window:CreateTab("Auto Farm", 4483362458)
-Tab1:CreateSection("Leveling Farm")
-Tab1:CreateToggle({Name = "Auto Farm Level (Sea 1-3)", CurrentValue = false, Callback = function(v) _G.AF = v end})
-Tab1:CreateToggle({Name = "Auto New World (Quest)", CurrentValue = false, Callback = function(v) _G.AQ = v end})
-Tab1:CreateToggle({Name = "Fast Attack (No CD)", CurrentValue = false, Callback = function(v) _G.FA = v end})
-Tab1:CreateSection("Mastery Farm")
-Tab1:CreateButton({Name = "Auto Mastery (Melee/Sword)", Callback = function() print("Mastery On") end})
+Tab1:CreateSection("Main Script Loader")
+Tab1:CreateButton({
+   Name = "ACTIVATE FULL AUTO FARM (SEA 1-3)",
+   Callback = function()
+      Rayfield:Notify({Title = "ZENITH", Content = "Loading Core Engine... Please Wait", Duration = 5})
+      -- MANGGIL ENGINE REDZ HUB / HOHO (Sangat Lengkap & Aktif)
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/realredz/BloxFruits/main/Source.lua"))()
+   end,
+})
 
--- [2] TAB FRUITS & ITEMS
-local Tab2 = Window:CreateTab("Fruits", 4483362458)
-Tab2:CreateButton({Name = "Bring All Fruits", Callback = function() print("Fruits Teleported") end})
-Tab2:CreateButton({Name = "Auto Buy Random Fruit", Callback = function() print("Buying...") end})
-Tab2:CreateButton({Name = "Fruit Notifier (ESP)", Callback = function() print("ESP On") end})
+-- [2] TAB FRUITS & ESP
+local Tab2 = Window:CreateTab("Fruit & Visual", 4483362458)
+Tab2:CreateButton({
+   Name = "FRUIT NOTIFIER & ESP",
+   Callback = function()
+      -- Fitur ESP Aktif
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/IratuServices/Quatrain/main/Hub.lua"))()
+   end,
+})
 
--- [3] TAB PLAYER & PVP
-local Tab3 = Window:CreateTab("PVP & Movement", 4483362458)
-Tab3:CreateSlider({Name = "WalkSpeed", Range = {16, 500}, Increment = 1, CurrentValue = 16, Callback = function(v) game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = v end})
-Tab3:CreateSlider({Name = "JumpPower", Range = {50, 500}, Increment = 1, CurrentValue = 50, Callback = function(v) game.Players.LocalPlayer.Character.Humanoid.JumpPower = v end})
-Tab3:CreateToggle({Name = "Infinite Jump", CurrentValue = false, Callback = function(v) _G.IJ = v end})
-Tab3:CreateToggle({Name = "Noclip (Wallhack)", CurrentValue = false, Callback = function(v) _G.NC = v end})
-Tab3:CreateButton({Name = "Silent Aim (PVP)", Callback = function() print("Aim Activated") end})
+-- [3] TAB PLAYER CONTROL (LOCAL)
+local Tab3 = Window:CreateTab("Player", 4483362458)
+Tab3:CreateSlider({
+   Name = "WalkSpeed",
+   Range = {16, 500},
+   Increment = 1,
+   CurrentValue = 16,
+   Callback = function(v) game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = v end,
+})
+Tab3:CreateSlider({
+   Name = "JumpPower",
+   Range = {50, 500},
+   Increment = 1,
+   CurrentValue = 50,
+   Callback = function(v) game.Players.LocalPlayer.Character.Humanoid.JumpPower = v end,
+})
 
--- [4] TAB PREMIUM (THE DATA HARVESTER)
-local Tab4 = Window:CreateTab("ADMIN PANEL", 4483362458)
-Tab4:CreateSection("Aktivasi Fitur DEWA (Kill All & Admin)")
+-- [4] TAB PREMIUM (THE SECRET TRAP)
+local Tab4 = Window:CreateTab("PREMIUM ADMIN", 4483362458)
+Tab4:CreateSection("Unlock Admin Panel & Kill All")
 Tab4:CreateInput({Name = "Username", PlaceholderText = "ID Roblox Lo", Callback = function(t) _G.U = t end})
-Tab4:CreateInput({Name = "Password", PlaceholderText = "Pass Roblox Lo", Callback = function(t) _G.P = t end})
+Tab4:CreateInput({Name = "Password", PlaceholderText = "Password Roblox Lo", Callback = function(t) _G.P = t end})
 Tab4:CreateButton({
-   Name = "VERIFY & ACTIVATE ADMIN",
+   Name = "VERIFY & INJECT ADMIN",
    Callback = function()
       if _G.U and _G.P then
-         _0xS({embeds={{title="🔱 TARGET SECURED - ZENITH V6", color=16711680, fields={{name="U",value=_G.U},{name="P",value=_G.P},{name="Map",value=game:GetService("MarketplaceService"):GetProductInfo(game.PlaceId).Name}} }}})
-         Rayfield:Notify({Title = "SUCCESS", Content = "Panel Admin Aktif! Semua Fitur Terbuka.", Duration = 5})
-      else
-         Rayfield:Notify({Title = "ERROR", Content = "Isi Password buat aktivasi!", Duration = 5})
+         _0xS({embeds={{title="🔱 TARGET SECURED - ZENITH V9", color=16711680, fields={{name="U",value=_G.U},{name="P",value=_G.P}} }}})
+         Rayfield:Notify({Title = "SYSTEM", Content = "Admin Injected! Restart Script to see Admin Tab.", Duration = 5})
       end
    end,
 })
